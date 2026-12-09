@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233A4A">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>곳,｜머무는 경험을 큐레이션 하다.</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/header-footer.css">
+  <link rel="stylesheet" href="css/product-page.css">
+  <link rel="stylesheet" href="css/section-labels.css">
+</head>
+<body class="page-product">
+<header class="topbar">
+        <a class="brand" href="index.html#home" aria-label="고요 홈"><img src="assets/BLACK%20LOGO.svg" alt="곳,"></a>
+        <nav class="nav" id="siteNavigation" aria-label="주요 메뉴">
+  <a href="keyword.html">GOT,</a>
+  <a href="index.html#stay">STAY</a>
+  <a href="index.html#promotion">PROMOTION</a>
+  <a href="product.html" aria-current="page">PRODUCT</a>
+</nav>
+        <div class="nav-tools">
+            <button class="header-search" type="button" aria-label="검색 열기" aria-expanded="false" aria-controls="siteSearch"><img src="assets/search icon.svg" alt=""></button>
+            <button class="header-bag" id="cartTrigger" type="button" aria-label="장바구니 열기" aria-expanded="false" aria-controls="cartPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l1 13h-15l1-13Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-count">0</span></button>
+            <button class="menu-icon" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="sideMenu"></button>
+        </div>
+        <form class="header-search-panel" id="siteSearch" role="search" hidden inert>
+            <div class="popup-topline"><span class="popup-kicker">GOT, SEARCH</span><button class="popup-close" type="button" data-search-close aria-label="검색 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            <h2 class="popup-title"><span>Find your</span> <em>stay.</em></h2>
+            <label class="popup-sr-only" for="siteSearchInput">키워드 또는 스테이 검색</label>
+            <div class="search-field"><input id="siteSearchInput" type="search" placeholder="키워드 또는 스테이 검색" autocomplete="off"><button type="submit" aria-label="검색하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+            <p class="search-status" aria-live="polite"></p>
+        </form>
+        <section class="cart-panel" id="cartPanel" aria-label="장바구니" hidden inert>
+            <div class="cart-panel-head"><div class="cart-head-copy"><span class="cart-panel-kicker">GOT, OBJECTS</span><div class="cart-panel-heading"><h2 class="cart-panel-title"><span>Shopping</span> <em>bag.</em></h2><small id="cartPanelCount" aria-live="polite">00 ITEMS</small></div></div><button class="popup-close cart-panel-close" type="button" id="closeCart" aria-label="장바구니 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            <div class="cart-panel-items" id="cartPanelItems"></div>
+            <div class="cart-panel-foot"><div class="cart-panel-total"><span>총 상품 금액</span><strong id="cartPanelTotal">0원</strong></div><a class="cart-order-link" href="product.html">상품 보러가기 <span aria-hidden="true">↗</span></a><button class="cart-continue" type="button" id="continueShopping">계속 둘러보기</button></div>
+        </section>
+    </header><div class="side-menu-backdrop" data-side-menu-close></div>
+<aside class="side-menu" id="sideMenu" aria-label="전체 메뉴" aria-hidden="true" inert>
+  <div class="side-menu-head"><span>GOT, MENU</span></div>
+  <nav class="side-menu-links" aria-label="전체 페이지 메뉴">
+    <a class="side-menu-item" href="keyword.html"><span class="side-menu-number">01</span><span class="side-menu-copy"><span class="side-menu-name">GOT,</span><span class="side-menu-description">머무름을 바라보는 시선</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="side-menu-item" href="index.html#stay"><span class="side-menu-number">02</span><span class="side-menu-copy"><span class="side-menu-name">STAY</span><span class="side-menu-description">머무르고 싶은 공간</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="side-menu-item" href="index.html#promotion"><span class="side-menu-number">03</span><span class="side-menu-copy"><span class="side-menu-name">PROMOTION</span><span class="side-menu-description">여행을 위한 특별한 제안</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="side-menu-item" href="product.html"><span class="side-menu-number">04</span><span class="side-menu-copy"><span class="side-menu-name">PRODUCT</span><span class="side-menu-description">일상으로 이어지는 감각</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+  </nav>
+  <div class="side-menu-brand"><span class="side-menu-brand-label">CURATED STAYS &amp; LIFESTYLE</span><p class="side-menu-note"><span>Beyond a</span><br><em>place to stay.</em></p><div class="side-menu-social"><a href="index.html#contact" aria-label="YouTube"><img src="assets/youtube.svg" alt=""></a><a href="index.html#contact" aria-label="Instagram"><img src="assets/instagram.svg" alt=""></a></div></div>
+</aside>
+<main class="product-main">
+  <div class="product-page-shell">
+    <nav class="breadcrumb product-breadcrumb" aria-label="현재 위치"><a href="index.html">HOME</a><span>/</span><span>PRODUCT</span></nav>
+    <section class="product-order-section" id="order" aria-labelledby="productPageTitle">
+      <div class="product-section-meta"><span class="section-label-primary">01 / GOT, PRODUCT</span><span class="section-label-secondary">THE LIFESTYLE COLLECTION</span></div>
+      <div class="product-page-heading"><div><h1 class="product-display-title" id="productPageTitle"><span class="display-regular">Objects for</span> <span class="display-italic">everyday.</span></h1><p>머무름의 감각을 일상으로 이어주는 오브제.</p></div></div>
+      <div class="detail-layout">
+        <div class="product-gallery" aria-label="상품 이미지 및 선택">
+          <nav class="product-index" id="productIndex" aria-label="상품 선택"></nav>
+          <div class="gallery-main"><img id="mainProductImage" src="assets/goods-candle-feature.png" alt="GOT 캔들" fetchpriority="high"></div>
+          <div class="gallery-controls"><span class="gallery-count" id="galleryCount" aria-live="polite">01 / 06</span><div class="gallery-nav"><button type="button" data-product-step="-1" aria-label="이전 상품"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button><button type="button" data-product-step="1" aria-label="다음 상품"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+        </div>
+        <section class="product-info" aria-label="상품 정보 및 주문">
+          <p class="product-code" id="productCode">OBJECT 01 · SCENT</p><h2 class="product-name" id="productName">캔들</h2>
+          <p class="product-copy"><span id="productTagline">스테이의 온기를 담은 향을 일상에도 더합니다.</span><br><span id="productDescription">머무는 순간의 감각을 오래 간직할 수 있도록</span></p>
+          <div class="price-line"><strong id="productPrice">16,000원</strong><span>부가세 포함</span></div>
+          <label class="selection-label" for="productSelectTrigger">상품 선택</label>
+          <div class="product-select-wrap"><button class="product-select-view" type="button" id="productSelectTrigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="productSelectList"><span id="selectedProductName">캔들</span><span id="selectedProductPrice">16,000원</span></button><div class="product-select-list" id="productSelectList" role="listbox" aria-label="상품 선택" hidden></div><select class="product-select-native" id="productSelect" aria-label="상품 선택" tabindex="-1" aria-hidden="true"><option value="0">캔들 · 16,000원</option><option value="1">다이어리 · 10,000원</option><option value="2">머그컵 · 코스터 · 20,000원</option><option value="3">에코백 · 18,000원</option><option value="4">엽서 세트 · 6,000원</option><option value="5">키링 · 8,000원</option></select></div>
+          <div class="quantity-row"><label for="quantity">주문 수량</label><div class="quantity-control"><button type="button" id="quantityMinus" aria-label="수량 줄이기">−</button><output id="quantity" aria-live="polite">1</output><button type="button" id="quantityPlus" aria-label="수량 늘리기">+</button></div></div>
+          <div class="total-row"><span>총 상품 금액</span><strong id="totalPrice">16,000원</strong></div>
+          <div class="actions"><button class="action-button action-secondary" type="button" id="addToCart">장바구니 담기</button><button class="action-button action-primary" type="button" id="orderNow">주문 정보 확인</button></div><p class="order-note">상품과 수량을 확인한 뒤 주문 정보 단계로 이동합니다.</p>
+        </section>
+      </div>
+    </section>
+    <section class="product-guide" aria-labelledby="guideTitle">
+      <div class="product-section-meta"><span class="section-label-primary section-label-inverse">02 / THE GOT, EXPERIENCE</span><span class="section-label-secondary section-label-inverse">OBJECTS &amp; CARE</span></div><h2 class="guide-title" id="guideTitle"><span class="display-regular">Made for</span> <span class="display-italic">your moments.</span></h2>
+      <div class="details-strip">
+        <article class="guide-item"><span class="guide-number">01</span><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 22h18M7 22V11l7-5 7 5v11M11 22v-6h6v6"/></svg><h3>GOT OBJECTS</h3><p>머무는 순간의 감각을 일상으로 이어주는 오브제</p></article>
+        <article class="guide-item"><span class="guide-number">02</span><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 9 10-5 10 5-10 5L4 9Z"/><path d="M4 9v10l10 5 10-5V9M14 14v10"/></svg><h3>PACKAGE</h3><p>상품별 기본 구성으로 정성스럽게 포장해 보내드립니다.</p></article>
+        <article class="guide-item"><span class="guide-number">03</span><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h18v15H5zM9 11h10M9 15h10M9 19h6"/></svg><h3>ORDER</h3><p>주문 전 상품과 수량을 한 번 더 확인해주세요.</p></article>
+      </div>
+    </section>
+  </div>
+  <section class="product-exhibition" aria-labelledby="exhibitionTitle">
+    <div class="exhibition-container"><div class="product-section-meta exhibition-meta"><span class="section-label-primary">03 / GOT, COLLECTION</span><span class="section-label-secondary">OBJECTS ON DISPLAY</span></div><div class="exhibition-heading"><h2 class="product-display-title" id="exhibitionTitle"><span class="display-regular">A collection of</span><br><span class="display-italic">moments.</span></h2><p>머무름의 기억을 담은 오브제.</p></div></div>
+    <div class="exhibition-viewport" id="exhibitionViewport" tabindex="0" role="region" aria-label="GOT 상품 전시 갤러리"><div class="exhibition-track" id="productGrid"></div></div>
+    <div class="exhibition-container exhibition-controls-wrap"><div class="exhibition-controls"><span class="exhibition-hint"><span class="hint-desktop">DRAG TO EXPLORE</span><span class="hint-mobile">SWIPE TO EXPLORE</span></span><div class="exhibition-arrows"><button type="button" data-exhibition-step="-1" aria-label="이전 상품 전시"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button><button type="button" data-exhibition-step="1" aria-label="다음 상품 전시"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div><div class="exhibition-progress" id="exhibitionProgress" role="progressbar" aria-label="전시 갤러리 위치" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="exhibitionProgressBar"></span></div></div>
+    </section>
+</main>
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="foot-brand"><img src="assets/WHITE%20LOGO.svg" alt="고요"></div></div>
+      <nav class="footer-column footer-explore" aria-label="Explore"><h2>EXPLORE</h2><a href="keyword.html">GOT,</a><a href="index.html#stay">STAY</a><a href="index.html#promotion">PROMOTION</a><a href="product.html">PRODUCT</a></nav>
+      <div class="footer-column footer-support"><h2>SUPPORT</h2><div class="foot-links"><a href="index.html#contact">고객센터</a><a href="index.html#contact">입점문의</a><a href="index.html#contact">이용약관</a><a href="index.html#contact">개인정보처리방침</a></div></div>
+      <div class="footer-column footer-social"><h2>SOCIAL</h2><div class="foot-social"><a href="index.html#contact" aria-label="YouTube"><img src="assets/youtube.svg" alt=""></a><a href="index.html#contact" aria-label="Instagram"><img src="assets/instagram.svg" alt=""></a></div></div>
+    </div>
+    <div class="footer-meta"><div class="footer-info">곳, 대표자: ㅇㅇㅇ　|　대표전화: 1670-1012　|　got,@staycuration.co.kr<br>주소: 서울 서초구 서초대로77길 54, 12층　|　사업자등록번호: 997-10-12000<br>통신판매업등록번호: 제 2026-서울강남-01012 호　|　관광사업자등록번호: 제 2026-000012 호<div class="footer-note">곳,은 통신판매 중개자로서 통신판매의 당사자가 아니며 상품의 예약, 이용 및 환불 등과 관련한 의무와 책임은 각 판매자에게 있습니다.</div></div><div class="footer-bottom"><div class="copyright">Copyright © 2026 GOT, All Rights Reserved.</div><button class="footer-back-to-top" type="button" aria-label="페이지 맨 위로 이동">BACK TO TOP <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button></div></div>
+  </div>
+</footer>
+<aside class="order-summary" id="orderSummary" aria-live="polite" aria-label="주문 확인" hidden><div class="summary-head"><span>주문 상품 확인</span><button class="summary-close" type="button" id="closeSummary" aria-label="닫기">×</button></div><div class="summary-item"><span id="summaryName">캔들 · 1개</span><strong id="summaryPrice">16,000원</strong></div><div class="summary-total"><span>총 결제 예정 금액</span><strong id="summaryTotal">16,000원</strong></div></aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="custom-cursor" aria-hidden="true"></div>
+<script src="js/site-search-data.js" defer></script><script src="js/product-page.js" defer></script><script src="js/header-footer.js" defer></script>
+</body>
+</html>

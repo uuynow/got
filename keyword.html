@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#233A4A">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <title>곳,｜머무는 경험을 큐레이션 하다.</title>
+    <link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/keyword.css">
+<link rel="stylesheet" href="css/legacy-keyword-late-01.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/header-footer.css">
+<link rel="stylesheet" href="css/keyword-sections.css">
+    <link rel="stylesheet" href="css/section-labels.css">
+</head>
+
+<body class="page-keyword">
+    <header class="topbar"><a class="brand" href="index.html#home" aria-label="고요 홈"><img src="assets/BLACK%20LOGO.svg" alt="곳,"></a>
+        <nav class="nav" id="siteNavigation" aria-label="주요 메뉴">
+  <a href="keyword.html" aria-current="page">GOT,</a>
+  <a href="index.html#stay">STAY</a>
+  <a href="index.html#promotion">PROMOTION</a>
+  <a href="product.html">PRODUCT</a>
+</nav>
+        <div class="nav-tools"><button class="header-search" type="button" aria-label="검색 열기" aria-expanded="false" aria-controls="siteSearch"><img
+                    src="assets/search icon.svg" alt=""></button><button class="header-bag" id="cartTrigger" type="button" aria-label="장바구니 열기" aria-expanded="false" aria-controls="cartPanel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5.5 8h13l1 13h-15l1-13Z" />
+                    <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                </svg><span class="cart-count" aria-live="polite">0</span></button><button class="menu-icon" type="button" aria-label="메뉴 열기" aria-expanded="false"
+                aria-controls="sideMenu"></button></div>
+        <form class="header-search-panel" id="siteSearch" role="search" hidden inert>
+            <div class="popup-topline"><span class="popup-kicker">GOT, SEARCH</span><button class="popup-close" type="button" data-search-close aria-label="검색 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            <h2 class="popup-title"><span>Find your</span> <em>stay.</em></h2>
+            <label class="popup-sr-only" for="siteSearchInput">키워드 또는 스테이 검색</label>
+            <div class="search-field"><input id="siteSearchInput" type="search" placeholder="키워드 또는 스테이 검색" autocomplete="off"><button type="submit" aria-label="검색하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+            <p class="search-status" aria-live="polite"></p>
+        </form>
+        <section class="cart-panel" id="cartPanel" aria-label="장바구니" hidden inert>
+            <div class="cart-panel-head"><div class="cart-head-copy"><span class="cart-panel-kicker">GOT, OBJECTS</span><div class="cart-panel-heading"><h2 class="cart-panel-title"><span>Shopping</span> <em>bag.</em></h2><small id="cartPanelCount" aria-live="polite">00 ITEMS</small></div></div><button class="popup-close cart-panel-close" type="button" id="closeCart" aria-label="장바구니 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            <div class="cart-panel-items" id="cartPanelItems"></div>
+            <div class="cart-panel-foot"><div class="cart-panel-total"><span>총 상품 금액</span><strong id="cartPanelTotal">0원</strong></div><a class="cart-order-link" href="product.html">상품 보러가기 <span aria-hidden="true">↗</span></a><button class="cart-continue" type="button" id="continueShopping">계속 둘러보기</button></div>
+        </section>
+    </header><div class="side-menu-backdrop" data-side-menu-close></div>
+<aside class="side-menu" id="sideMenu" aria-label="전체 메뉴" aria-hidden="true" inert>
+  <div class="side-menu-head"><span>GOT, MENU</span></div>
+  <nav class="side-menu-links" aria-label="전체 페이지 메뉴">
+    <a class="side-menu-item" href="keyword.html"><span class="side-menu-number">01</span><span class="side-menu-copy"><span class="side-menu-name">GOT,</span><span class="side-menu-description">머무름을 바라보는 시선</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="side-menu-item" href="index.html#stay"><span class="side-menu-number">02</span><span class="side-menu-copy"><span class="side-menu-name">STAY</span><span class="side-menu-description">머무르고 싶은 공간</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="side-menu-item" href="index.html#promotion"><span class="side-menu-number">03</span><span class="side-menu-copy"><span class="side-menu-name">PROMOTION</span><span class="side-menu-description">여행을 위한 특별한 제안</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+    <a class="side-menu-item" href="product.html"><span class="side-menu-number">04</span><span class="side-menu-copy"><span class="side-menu-name">PRODUCT</span><span class="side-menu-description">일상으로 이어지는 감각</span></span><svg class="side-menu-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+  </nav>
+  <div class="side-menu-brand"><span class="side-menu-brand-label">CURATED STAYS &amp; LIFESTYLE</span><p class="side-menu-note"><span>Beyond a</span><br><em>place to stay.</em></p><div class="side-menu-social"><a href="index.html#contact" aria-label="YouTube"><img src="assets/youtube.svg" alt=""></a><a href="index.html#contact" aria-label="Instagram"><img src="assets/instagram.svg" alt=""></a></div></div>
+</aside>
+    <main>
+        <nav class="got-breadcrumb" aria-label="현재 위치"><a href="index.html">HOME</a><span>/</span><span>GOT,</span></nav>
+        <section class="keyword-content" id="keyword-detail">
+            <div class="keyword-edition-head"><span>KEYWORD</span><button class="keyword-autoplay-toggle" type="button" aria-label="키워드 자동 전환 일시 정지" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button></div>
+            <nav class="keyword-list" id="keyword-selector" aria-label="키워드 선택"><button data-index="0"><span
+                        class="num">01</span><span class="keyword-name">천천히</span></button><button data-index="1"><span
+                        class="num">02</span><span class="keyword-name">너머</span></button><button class="active" data-index="2"><span
+                        class="num">03</span><span class="keyword-name">여백</span></button><button data-index="3"><span
+                        class="num">04</span><span class="keyword-name">사이</span></button><button data-index="4"><span class="num">05</span><span class="keyword-name">발견</span></button>
+            </nav>
+            <div class="feature">
+                <button class="keyword-peek keyword-peek-prev" type="button" data-step="-1" aria-label="이전 키워드 이미지"><img id="prevKeywordImage" src="assets/keyword-2.png" alt="너머 키워드 미리보기"></button>
+                <div class="feature-image-frame">
+                    <div class="feature-image-clip">
+                        <img id="featureImage" src="assets/keyword-3.png" alt="여백 키워드 추천 스테이">
+                    </div>
+                    <div class="feature-copy">
+                        <div class="eyebrow" id="featureEyebrow"><span>KEYWORD</span> <span class="keyword-index">03</span></div>
+                        <h2 id="featureTitle">비움이 주는 온전한 휴식</h2>
+                        <p id="featureDesc">군더더기 없는 공간 속에서 마음이 한결 가벼워지는 순간. 여백은 단순한 비움이 아니라, 더 깊은 휴식을 위한 시작입니다.</p>
+                        <a class="outline-link" id="featureLink" href="index.html#stay">VIEW MORE <span>↗</span></a>
+                    </div>
+                </div>
+                <div class="keyword-stepper" aria-label="키워드 넘기기"><button type="button" data-step="-1" aria-label="이전 키워드"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m0 0 7-7m-7 7 7 7"/></svg></button><button type="button" data-step="1" aria-label="다음 키워드"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-7-7m7 7-7 7"/></svg></button></div>
+                <button class="keyword-peek keyword-peek-next" type="button" data-step="1" aria-label="다음 키워드 이미지"><img id="nextKeywordImage" src="assets/keyword-4.png" alt="사이 키워드 미리보기"></button>
+            </div>
+            <section class="recommend">
+                <div class="recommend-topline">
+                    <span class="recommend-section-label section-label-primary">02 / GOT, SELECTED STAYS</span>
+                    <span class="recommend-side-label section-label-secondary">THE CURATED EDIT</span>
+                </div>
+                <div class="recommend-heading">
+                    <h2><span class="display-regular">Curate the</span> <span class="display-italic">moment.</span></h2>
+                    <div class="recommend-nav" aria-label="숙소 인덱스 탐색">
+                        <button type="button" data-recommend-prev aria-label="이전 숙소 묶음">←</button>
+                        <button type="button" data-recommend-next aria-label="다음 숙소 묶음">→</button>
+                    </div>
+                </div>
+                <div class="recommend-grid" id="recommendGrid" aria-live="polite"></div>
+                <div class="recommend-footer">
+                    <span class="recommend-count" data-recommend-count aria-live="polite">01 / 03</span>
+                    <div class="recommend-progress" aria-hidden="true"><span data-recommend-progress></span></div>
+                    <span class="recommend-total" data-recommend-total>03</span>
+                    <a class="browse-keywords" href="#keyword-selector">전체보기 <span aria-hidden="true">↗</span></a>
+                </div>
+            </section>
+        </section>
+        <section class="keyword-product-campaign" aria-labelledby="productCampaignTitle">
+            <div class="campaign-topline">
+                <span class="section-label-primary">03 / GOT, PRODUCT</span>
+                <span class="section-label-secondary">THE LIFESTYLE EDIT</span>
+            </div>
+            <header class="campaign-heading">
+                <h2 id="productCampaignTitle"><span class="display-regular">Beyond the stay,</span><br><span class="display-italic">into everyday.</span></h2>
+                <p>공간에서 경험한 감각을 일상으로.</p>
+            </header>
+            <div class="campaign-image-frame">
+                <img src="assets/got-product-showroom.png" alt="GOT 라이프스타일 제품 쇼룸">
+            </div>
+            <div class="campaign-collection-row">
+                <div class="campaign-collection-copy">
+                    <p class="campaign-collection-title">Selected Stays &amp; Lifestyle</p>
+                    <p class="campaign-collection-label section-label-secondary">THE GOT, COLLECTION</p>
+                </div>
+                <a class="campaign-cta" href="product.html">VIEW COLLECTION <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+    </main>
+    <footer id="contact">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="foot-brand"><img src="assets/WHITE%20LOGO.svg" alt="고요"></div></div>
+      <nav class="footer-column footer-explore" aria-label="Explore"><h2>EXPLORE</h2><a href="keyword.html">GOT,</a><a href="index.html#stay">STAY</a><a href="index.html#promotion">PROMOTION</a><a href="product.html">PRODUCT</a></nav>
+      <div class="footer-column footer-support"><h2>SUPPORT</h2><div class="foot-links"><a href="index.html#contact">고객센터</a><a href="index.html#contact">입점문의</a><a
+                href="index.html#contact">이용약관</a><a href="index.html#contact">개인정보처리방침</a></div></div>
+      <div class="footer-column footer-social"><h2>SOCIAL</h2><div class="foot-social"><a href="index.html#contact" aria-label="YouTube"><img src="assets/youtube.svg"
+                            alt="YouTube"></a><a href="index.html#contact" aria-label="Instagram"><img
+                            src="assets/instagram.svg" alt="Instagram"></a></div></div>
+    </div>
+    <div class="footer-meta"><div class="footer-info">곳, 대표자: ㅇㅇㅇ　|　대표전화: 1670-1012　|　got,@staycuration.co.kr<br>주소: 서울 서초구 서초대로77길 54,
+                12층　|　사업자등록번호: 997-10-12000<br>통신판매업등록번호: 제 2026-서울강남-01012 호　|　관광사업자등록번호: 제 2026-000012 호<div class="footer-note">곳,은 통신판매 중개자로서 통신판매의 당사자가 아니며 상품의 예약, 이용 및 환불 등과 관련한 의무와 책임은 각 판매자에게 있습니다.</div></div><div class="footer-bottom"><div class="copyright">Copyright © 2026 GOT, All Rights Reserved.</div><button class="footer-back-to-top" type="button" aria-label="페이지 맨 위로 이동">BACK TO TOP <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"/></svg></button></div></div>
+  </div>
+</footer>
+    <div class="custom-cursor" aria-hidden="true"></div>
+    <script>
+        const keywords = [
+            { name: '천천히', desc: '빠르게 흐르는 일상에서 잠시 벗어나,\n오래 머물수록 좋은 공간을 소개합니다.', title: '조금 느려도 괜찮은 하루', feature: '머무는 속도를 늦추고, 나에게 집중하는 시간.\n오래 머물수록 편안해지는 공간을 만나보세요.', place: '경기도 동두천시', price: '1박 620,000원~', image: 'keyword-1.png', hero: 'keyword-1.png' },
+            { name: '너머', desc: '낯선 길 끝에서 새로운 풍경을 만나고,\n온전한 나만의 시간을 발견해 보세요.', title: '익숙한 풍경 너머의 쉼', feature: '바다와 하늘이 맞닿은 풍경 속에서\n새로운 감각의 하루를 경험합니다.', place: '경상북도 포항시', price: '1박 350,000원~', image: 'keyword-2.png', hero: 'keyword-2.png' },
+            { name: '여백', desc: '비워진 공간이 주는 여유.\n그 안에서 찾는 나만의 속도.', title: '비움이 주는 온전한 휴식', feature: '군더더기 없는 공간 속, 마음이 한결 가벼워지는 순간.\n단순한 비움이 아니라 더 깊은 휴식을 위한 시작입니다.', place: '강원도 홍천군', price: '1박 1,000,000원~', image: 'keyword-3.png', hero: 'keyword-3.png' },
+            { name: '사이', desc: '나무와 빛, 건축이 조용히 이어지는 곳에서\n특별한 하루를 경험합니다.', title: '자연과 공간 사이', feature: '사람과 사람, 도시와 자연 사이,\n함께하는 시간이 더 오래 남는 곳.', place: '경상북도 경주시', price: '1박 350,000원~', image: 'keyword-4.png', hero: 'keyword-4.png' },
+            { name: '발견', desc: '천천히 걷다 보면 만나는 소소한 기쁨으로\n오늘의 여행에 새로운 장면을 더해보세요.', title: '작은 발견이 있는 여행', feature: '아직 몰랐던 풍경과 마주하며\n나만의 새로운 장면을 발견해 보세요.', place: '제주도 제주시', price: '1박 650,000원~', image: 'keyword-5.png', hero: 'keyword-5.png' }
+        ];
+        const recs = [{ name: '숲이 품은 집, 숲을 품은 집', place: '전북 · 전주', price: '1박 650,000원~', image: 'space-1.png' }, { name: '바다와 이어지는 프라이빗 풀', place: '부산 · 기장', price: '1박 320,000원~', image: 'space-2.png' }, { name: '절제된 구조와 차분함', place: '경남 · 거창', price: '1박 350,000원~', image: 'space-3.png' }, { name: '곡선의 질감과 흐름', place: '경북 · 경주', price: '1박 280,000원~', image: 'stay-curved-interior.jpg' }, { name: '햇살이 머무는 오아시스', place: '제주도', price: '1박 490,000원~', image: 'stay-jeju-pool.jpg' }, { name: '자연이 풍경화가 되는 창', place: '강원 · 홍천', price: '1박 432,000원~', image: 'stay-open-living.jpg' }];
+        const params = new URLSearchParams(location.search); const requestedIndex = keywords.findIndex(item => item.name === params.get('keyword')); let current = requestedIndex < 0 ? 0 : requestedIndex;
+        const list = [...document.querySelectorAll('.keyword-list button[data-index]')], grid = document.querySelector('#recommendGrid');
+        function asset(file) { return 'assets/' + encodeURIComponent(file).replaceAll('%2F', '/') }
+        let recommendationPage = 0;
+        const getRecommendationPageSize = () => window.matchMedia('(max-width: 767px)').matches ? 1 : 2;
+        let recommendationPageSize = getRecommendationPageSize();
+        function renderRecommendations() {
+            grid.innerHTML = '';
+            const track = document.createElement('div');
+            track.className = 'recommend-track';
+            recommendationPageSize = getRecommendationPageSize();
+            for (let start = 0; start < recs.length; start += recommendationPageSize) {
+                const page = document.createElement('div');
+                page.className = 'recommend-page';
+                recs.slice(start, start + recommendationPageSize).forEach((item, offset) => {
+                    const itemIndex = start + offset;
+                    const card = document.createElement('article');
+                    card.className = 'recommend-card';
+                    card.innerHTML = `<div class="recommend-image"><a href="index.html#stay"><img src="${asset(item.image)}" alt="${item.name}" loading="lazy"></a><button class="stay-favorite" type="button" aria-label="${item.name} 찜하기" aria-pressed="false"><svg class="heart-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 4.8a5.4 5.4 0 0 0-7.6 0L12 6l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6l1.2 1.2L12 21l7.6-7.4 1.2-1.2a5.4 5.4 0 0 0 0-7.6Z"/></svg></button></div><div class="recommend-index-row"><span>${String(itemIndex + 1).padStart(2, '0')}</span><a href="index.html#stay" aria-label="${item.name} 자세히 보기">↗</a></div><div class="recommend-divider" aria-hidden="true"></div><div class="recommend-caption"><h3><a href="index.html#stay">${item.name}</a></h3><div class="recommend-info-row"><p class="recommend-meta">${item.place}</p><p class="recommend-price">${item.price}</p></div></div>`;
+                    page.append(card);
+                });
+                track.append(page);
+            }
+            grid.append(track);
+            recommendationPage = 0;
+            updateRecommendationSlider();
+        }
+        function updateRecommendationSlider() {
+            const track = grid.querySelector('.recommend-track');
+            const pages = track ? [...track.children] : [];
+            const count = document.querySelector('[data-recommend-count]');
+            const total = document.querySelector('[data-recommend-total]');
+            const progress = document.querySelector('[data-recommend-progress]');
+            const previous = document.querySelector('[data-recommend-prev]');
+            const next = document.querySelector('[data-recommend-next]');
+            if (!track || !pages.length) return;
+            pages.forEach((page, index) => {
+                const active = index === recommendationPage;
+                page.classList.toggle('is-active', active);
+                page.setAttribute('aria-hidden', String(!active));
+                page.inert = !active;
+            });
+            if (count) count.textContent = String(recommendationPage + 1).padStart(2, '0');
+            if (total) total.textContent = String(pages.length).padStart(2, '0');
+            if (progress) progress.style.width = `${((recommendationPage + 1) / pages.length) * 100}%`;
+            if (previous) previous.disabled = recommendationPage === 0;
+            if (next) next.disabled = recommendationPage === pages.length - 1;
+            const navigation = document.querySelector('.recommend-nav');
+            const footer = document.querySelector('.recommend-footer');
+            if (navigation) navigation.hidden = pages.length <= 1;
+            if (footer) footer.hidden = pages.length <= 1;
+        }
+        document.querySelector('[data-recommend-prev]')?.addEventListener('click', () => { recommendationPage = Math.max(0, recommendationPage - 1); updateRecommendationSlider(); });
+        document.querySelector('[data-recommend-next]')?.addEventListener('click', () => { const pages = grid.querySelectorAll('.recommend-page').length; recommendationPage = Math.min(pages - 1, recommendationPage + 1); updateRecommendationSlider(); });
+        window.addEventListener('resize', () => {
+            const nextPageSize = getRecommendationPageSize();
+            if (nextPageSize === recommendationPageSize) return;
+            recommendationPage = 0;
+            renderRecommendations();
+        }, { passive: true });
+        const feature = document.querySelector('.feature');
+        const featureImage = document.querySelector('#featureImage');
+        const featureClip = feature?.querySelector('.feature-image-clip');
+        const keywordAutoplayToggle = document.querySelector('.keyword-autoplay-toggle');
+        let keywordAutoplayPaused = false;
+        let keywordTimer, keywordTransitionTimer = 0, keywordCopyTimer = 0, keywordTransitionToken = 0, incomingFeatureImage = null;
+        function commitIncomingImage() {
+            if (!incomingFeatureImage) return;
+            featureImage.src = incomingFeatureImage.src;
+            featureImage.alt = incomingFeatureImage.alt;
+            incomingFeatureImage.remove();
+            incomingFeatureImage = null;
+        }
+        function updateKeywordContent(index, item, updateUrl) {
+            document.querySelector('#featureEyebrow').innerHTML = `<span>KEYWORD</span> <span class="keyword-index">0${index + 1}</span>`;
+            document.querySelector('#featureTitle').textContent = index === 2 ? '비움이 주는 온전한 휴식' : item.title;
+            document.querySelector('#featureDesc').textContent = item.feature;
+            const previousKeyword = keywords[(index + keywords.length - 1) % keywords.length];
+            const nextKeyword = keywords[(index + 1) % keywords.length];
+            const previousImage = document.querySelector('#prevKeywordImage');
+            const nextImage = document.querySelector('#nextKeywordImage');
+            previousImage.src = asset(previousKeyword.hero);
+            previousImage.alt = `${previousKeyword.name} 키워드 미리보기`;
+            nextImage.src = asset(nextKeyword.hero);
+            nextImage.alt = `${nextKeyword.name} 키워드 미리보기`;
+            document.querySelector('.keyword-peek-prev')?.setAttribute('aria-label', `이전 키워드: ${previousKeyword.name}`);
+            document.querySelector('.keyword-peek-next')?.setAttribute('aria-label', `다음 키워드: ${nextKeyword.name}`);
+            list.forEach((button, i) => { button.classList.toggle('active', i === index); button.setAttribute('aria-current', i === index ? 'true' : 'false') });
+            const keywordProgress = document.querySelector('#keywordProgress');
+            if (keywordProgress) keywordProgress.textContent = `${String(index + 1).padStart(2, '0')} / 05`;
+            if (window.matchMedia('(max-width: 767px)').matches) list[index].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+            renderRecommendations();
+            if (updateUrl) history.replaceState(null, '', `keyword.html?keyword=${encodeURIComponent(item.name)}`);
+        }
+        function updateKeywordContentWithFade(index, item, updateUrl, token, animate) {
+            window.clearTimeout(keywordCopyTimer);
+            feature.classList.remove('is-copy-switching');
+            if (!animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                updateKeywordContent(index, item, updateUrl);
+                return;
+            }
+            feature.classList.add('is-copy-switching');
+            updateKeywordContent(index, item, updateUrl);
+            keywordCopyTimer = window.setTimeout(() => {
+                if (token !== keywordTransitionToken) return;
+                feature.classList.remove('is-copy-switching');
+            }, 100);
+        }
+        async function showKeyword(index, updateUrl = true, animate = true) {
+            current = (index + keywords.length) % keywords.length;
+            const selectedIndex = current;
+            const item = keywords[selectedIndex];
+            const token = ++keywordTransitionToken;
+            window.clearTimeout(keywordTransitionTimer);
+            window.clearTimeout(keywordCopyTimer);
+            feature.classList.remove('is-copy-switching');
+            commitIncomingImage();
+            feature.classList.remove('is-switching');
+
+            const source = asset(item.image);
+            const preload = new Image();
+            preload.src = source;
+            try {
+                if (typeof preload.decode === 'function') await preload.decode();
+                else if (!preload.complete) await new Promise((resolve, reject) => { preload.onload = resolve; preload.onerror = reject; });
+            } catch {
+                if (token !== keywordTransitionToken) return;
+                featureImage.src = source;
+                featureImage.alt = `${item.name} 키워드 추천 스테이`;
+                updateKeywordContentWithFade(selectedIndex, item, updateUrl, token, animate);
+                feature.classList.remove('is-switching');
+                return;
+            }
+            if (token !== keywordTransitionToken) return;
+
+            if (animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                const layer = document.createElement('img');
+                layer.className = 'feature-image-transition-layer';
+                layer.src = source;
+                layer.alt = `${item.name} 키워드 추천 스테이`;
+                layer.decoding = 'async';
+                featureClip.append(layer);
+                incomingFeatureImage = layer;
+                feature.classList.add('is-switching');
+                updateKeywordContentWithFade(selectedIndex, item, updateUrl, token, true);
+                requestAnimationFrame(() => layer.classList.add('is-visible'));
+                keywordTransitionTimer = window.setTimeout(() => {
+                    if (token !== keywordTransitionToken) return;
+                    commitIncomingImage();
+                    feature.classList.remove('is-switching');
+                }, 760);
+            } else {
+                featureImage.src = source;
+                featureImage.alt = `${item.name} 키워드 추천 스테이`;
+                updateKeywordContentWithFade(selectedIndex, item, updateUrl, token, false);
+            }
+        }
+        function syncKeywordAutoplayToggle() {
+            const motionReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            keywordAutoplayToggle.disabled = motionReduced || window.matchMedia('(max-width: 767px)').matches;
+            keywordAutoplayToggle.setAttribute('aria-pressed', String(keywordAutoplayPaused));
+            keywordAutoplayToggle.setAttribute('aria-label', motionReduced ? '모션 감소 설정으로 자동 전환이 비활성화됨' : keywordAutoplayPaused ? '키워드 자동 전환 재생' : '키워드 자동 전환 일시 정지');
+            keywordAutoplayToggle.querySelector('span').textContent = keywordAutoplayPaused ? '▶' : 'Ⅱ';
+        }
+        function restartKeywordAutoplay() { window.clearInterval(keywordTimer); syncKeywordAutoplayToggle(); if (keywordAutoplayPaused || window.matchMedia('(max-width: 767px)').matches) return; if (!document.hidden && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !feature.matches(":hover") && !feature.contains(document.activeElement)) keywordTimer = window.setInterval(() => showKeyword(current + 1), 6000); }
+        document.querySelector('.keyword-stepper')?.addEventListener('click', event => { const button = event.target.closest('button[data-step]'); if (!button) return; showKeyword(current + Number(button.dataset.step)); restartKeywordAutoplay(); });
+        document.querySelectorAll('.keyword-peek[data-step]').forEach(button => button.addEventListener('click', () => { showKeyword(current + Number(button.dataset.step)); restartKeywordAutoplay(); }));
+        list.forEach((button, i) => button.addEventListener('click', () => { showKeyword(i); restartKeywordAutoplay(); }));
+        let swipeStart = null;
+        feature.addEventListener('pointerdown', event => {
+            if (event.pointerType === 'mouse' || event.target.closest('button,a')) return;
+            swipeStart = { x: event.clientX, y: event.clientY };
+        }, { passive: true });
+        feature.addEventListener('pointerup', event => {
+            if (!swipeStart) return;
+            const dx = event.clientX - swipeStart.x, dy = event.clientY - swipeStart.y;
+            swipeStart = null;
+            if (Math.abs(dx) < 48 || Math.abs(dx) <= Math.abs(dy) * 1.2) return;
+            showKeyword(current + (dx < 0 ? 1 : -1));
+            restartKeywordAutoplay();
+        }, { passive: true });
+        feature.addEventListener('pointercancel', () => { swipeStart = null; }, { passive: true });
+        showKeyword(current, false, false); restartKeywordAutoplay();
+        feature.addEventListener('pointerenter', () => window.clearInterval(keywordTimer));
+        feature.addEventListener('pointerleave', restartKeywordAutoplay);
+        feature.addEventListener('focusin', () => window.clearInterval(keywordTimer));
+        feature.addEventListener('focusout', event => { if (!feature.contains(event.relatedTarget)) restartKeywordAutoplay(); });
+        keywordAutoplayToggle.addEventListener('click', () => { keywordAutoplayPaused = !keywordAutoplayPaused; restartKeywordAutoplay(); });
+        list[0].parentElement.addEventListener('mouseenter', () => window.clearInterval(keywordTimer));
+        list[0].parentElement.addEventListener('mouseleave', restartKeywordAutoplay);
+        list[0].parentElement.addEventListener('focusin', () => window.clearInterval(keywordTimer));
+        list[0].parentElement.addEventListener('focusout', event => { if (!event.currentTarget.contains(event.relatedTarget)) restartKeywordAutoplay(); });
+        window.addEventListener('resize', restartKeywordAutoplay, { passive: true });
+        window.addEventListener('got:select-keyword', event => {
+            const index = keywords.findIndex(item => item.name === event.detail?.name);
+            if (index < 0) return;
+            showKeyword(index);
+            restartKeywordAutoplay();
+        });
+        document.addEventListener('visibilitychange', () => document.hidden ? window.clearInterval(keywordTimer) : restartKeywordAutoplay());
+        window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change', restartKeywordAutoplay);
+    </script>
+    
+    
+    
+
+
+
+<script>
+(()=>{if(!('IntersectionObserver'in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const groups=['.section-heading','.section>.eyebrow','.section>h2','.section>.intro','.tab-panel','.stay-card','.product-intro','.product-card','.moments .social','.moment-tile','.keyword-content>.feature','.recommend-heading','.recommend-card','.keyword-product-campaign .campaign-heading','.keyword-product-campaign .campaign-image-frame','.keyword-product-campaign .campaign-collection-row','.feature-copy'];const nodes=[...document.querySelectorAll(groups.join(','))];if(!nodes.length)return;document.body.classList.add('motion-ready');const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -5% 0px'});nodes.forEach(node=>{node.classList.add('scroll-reveal');observer.observe(node)});document.querySelectorAll('.stay-card,.product-card,.moment-tile,.recommend-card').forEach((node,index)=>node.style.setProperty('--reveal-order',index%6));nodes.forEach(node=>{if(node.style.getPropertyValue('--reveal-order'))node.dataset.revealOrder=node.style.getPropertyValue('--reveal-order')})})();
+</script>
+
+
+
+
+
+
+
+    
+    
+    
+    
+    
+    
+    <script>
+        (() => {
+            const feature = document.querySelector('.feature');
+            const selector = document.querySelector('#keyword-selector');
+            if (!feature || !selector) return;
+            const updateFeatureLayout = () => {
+                const activeIndex = Number(selector.querySelector('button.active')?.dataset.index || 0);
+                feature.dataset.layout = activeIndex % 2 ? 'copy-first' : 'image-first';
+            };
+            updateFeatureLayout();
+            selector.addEventListener('click', () => requestAnimationFrame(updateFeatureLayout));
+        })();
+    </script>
+
+    
+
+
+
+
+<script src="js/site-search-data.js" defer></script>
+<script src="js/keyword-cart.js" defer></script>
+<script src="js/stay-favorites.js" defer></script>
+<script src="js/header-footer.js" defer></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
