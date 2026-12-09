@@ -1,0 +1,141 @@
+/* Homepage-only vertical rhythm, compact editorial viewport fit and product stickies. */
+
+/* The section's first content remains below the sticky site header after anchor navigation. */
+#keyword.section {
+  margin-top: 88px;
+  padding-top: 32px !important;
+  padding-bottom: 24px !important;
+  scroll-margin-top: calc(var(--home-sticky-header-height, 88px) - 18px);
+}
+
+#stay.section {
+  margin-top: 80px;
+  padding-top: 16px !important;
+  padding-bottom: 64px !important;
+  scroll-margin-top: var(--home-sticky-header-height, 88px);
+}
+
+#promotion.promo { margin-top: 12px !important; }
+
+html body main #product.product-scroll {
+  margin-top: 96px !important;
+  padding-top: 24px !important;
+  padding-bottom: 48px !important;
+  scroll-margin-top: var(--home-sticky-header-height, 88px);
+}
+
+html body main #moments.section.moments {
+  margin-top: 0;
+  padding-top: 72px !important;
+  padding-bottom: 96px !important;
+  scroll-margin-top: var(--home-sticky-header-height, 88px);
+}
+
+/* Keyword: keep the established 3:2 frame except when viewport height is constrained. */
+@media (min-width: 1200px) {
+  #keyword .keyword-tabs { margin-top: 32px; margin-bottom: 20px; }
+  #keyword .keyword-footer { margin-top: 22px; }
+}
+
+@media (min-width: 1200px) and (max-height: 900px) {
+  #keyword.section { padding-top: 24px !important; padding-bottom: 20px !important; }
+  #keyword .keyword-tabs { margin-top: 24px; margin-bottom: 16px; }
+  #keyword .keyword-footer { margin-top: 16px; }
+}
+
+@media (min-width: 1200px) and (max-height: 780px) {
+  #keyword .keyword-section-label { margin-bottom: 10px; }
+  #keyword.section > .keyword-shell .keyword-intro { margin-top: 10px; }
+  #keyword .keyword-tabs { margin-top: 18px; margin-bottom: 12px; }
+  #keyword .keyword-tabs button { min-height: 54px; }
+  #keyword .tab-panel { gap: 44px; }
+  #keyword .keyword-footer { margin-top: 12px; }
+}
+
+/* Stay prices share a baseline; the existing card flex space absorbs the alignment. */
+@media (min-width: 1200px) {
+  #stay .stay-card .price-row { margin-top: auto !important; padding-top: 16px !important; }
+  #stay .stay-controls { margin-top: 12px; }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  #keyword.section {
+    margin-top: 56px;
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+  #keyword .keyword-tabs { margin-top: 24px; margin-bottom: 18px; }
+  #keyword .keyword-footer { margin-top: 18px; }
+  #stay.section { margin-top: 40px; padding-top: 16px !important; padding-bottom: 40px !important; }
+  #promotion.promo { margin-top: 12px !important; }
+  html body main #product.product-scroll { margin-top: 56px !important; padding-top: 32px !important; padding-bottom: 8px !important; }
+  html body main #moments.section.moments { padding-top: 80px !important; padding-bottom: 80px !important; }
+}
+
+@media (max-width: 767px) {
+  #keyword.section {
+    margin-top: 40px;
+    padding-top: 32px !important;
+    padding-bottom: 8px !important;
+  }
+  #stay.section { margin-top: 40px; padding-top: 24px !important; padding-bottom: 24px !important; }
+  #promotion.promo { margin-top: 12px !important; }
+  html body main #product.product-scroll { margin-top: 40px !important; padding-top: 32px !important; padding-bottom: 8px !important; }
+  html body main #moments.section.moments { padding-top: 64px !important; padding-bottom: 64px !important; }
+}
+
+/* Product section: shared heading sticks below the measured global header;
+   showroom and category rail then remain available beneath it. */
+@media (min-width: 1200px) and (min-height: 761px) {
+  #product .product-heading {
+    position: sticky;
+    top: var(--home-sticky-header-height, 88px);
+    z-index: 40;
+    box-sizing: border-box;
+    margin-bottom: 0;
+    padding-bottom: clamp(48px, 5vw, 64px);
+    background: var(--color-background);
+  }
+
+  #product .collection-intro {
+    position: sticky;
+    top: calc(var(--home-sticky-header-height, 88px) + var(--product-heading-sticky-height, 160px));
+    z-index: 20;
+    background: var(--color-background);
+  }
+
+  #product .product-cats {
+    position: sticky !important;
+    top: calc(var(--home-sticky-header-height, 88px) + var(--product-heading-sticky-height, 160px));
+    z-index: 30;
+    margin-top: 0;
+    background: var(--color-background);
+  }
+}
+
+/* Short desktop viewports retain natural page scroll and only pin the category rail. */
+@media (min-width: 1200px) and (max-height: 760px) {
+  #product .product-heading {
+    position: relative;
+    top: auto;
+    z-index: auto;
+    margin-bottom: clamp(32px, 4vw, 48px);
+    padding-bottom: 0;
+    background: transparent;
+  }
+
+  #product .collection-intro { position: static; top: auto; }
+
+  #product .product-cats {
+    position: sticky !important;
+    top: var(--home-sticky-header-height, 88px);
+    z-index: 30;
+    background: var(--color-background);
+  }
+}
+
+@media (max-width: 1199px) {
+  #product .product-heading { position: relative; top: auto; z-index: auto; padding-bottom: 0; background: transparent; }
+  #product .collection-intro { position: static; top: auto; }
+  #product .product-cats { position: relative !important; top: auto; z-index: auto; background: transparent; }
+}
